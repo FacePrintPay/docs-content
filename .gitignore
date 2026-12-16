@@ -54,3 +54,5 @@ jspm_packages/
 .env
 .env.test
 .vercel
+*.bak
+__pycache__/
